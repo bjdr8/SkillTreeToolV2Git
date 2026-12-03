@@ -26,7 +26,6 @@ public class NodeEditInformation : MonoBehaviour
     public void SetCurrentNode(NodeData newNode)    // add every new editable piece of information here
     {
         this.currentNode = newNode;
-        this.currentNode.CheckCurrentValues();
         this.nodeNameInput.text = newNode.nodeName;
         this.position = newNode.transform.position;
         this.xPosition.text = this.position.x.ToString();

@@ -2577,6 +2577,7 @@ MonoBehaviour:
   nodeEditMenu: {fileID: 1540886264}
   menuStateMachine: {fileID: 1569375411}
   nodeHolder: {fileID: 1014967088}
+  nodeList: []
 --- !u!4 &892274106
 Transform:
   m_ObjectHideFlags: 0
@@ -2998,6 +2999,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1014967088}
     m_Modifications:
     - target: {fileID: -8476486391504782565, guid: 5b90badf897d0284499881bf6e7c75c6, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8476486391504782565, guid: 5b90badf897d0284499881bf6e7c75c6, type: 3}
       propertyPath: nodeManager
       value: 
       objectReference: {fileID: 892274105}
@@ -3247,7 +3252,7 @@ GameObject:
   - component: {fileID: 1527760719}
   - component: {fileID: 1527760718}
   m_Layer: 5
-  m_Name: InputField (TMP)
+  m_Name: Variable Input
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3508,7 +3513,7 @@ MonoBehaviour:
   xPosition: {fileID: 1984730290}
   yPosition: {fileID: 1879609002}
   nodeCostInput: {fileID: 626693941}
-  nodeVariableInput: {fileID: 0}
+  nodeVariableInput: {fileID: 1527760718}
 --- !u!1 &1569375410
 GameObject:
   m_ObjectHideFlags: 0

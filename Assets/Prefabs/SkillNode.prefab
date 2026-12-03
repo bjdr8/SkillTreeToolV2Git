@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: -8476486391504782565}
   - component: {fileID: 4265232483664593756}
   - component: {fileID: 6090523795456536996}
+  - component: {fileID: 6307735114623837665}
   - component: {fileID: 1383093427871574479}
   - component: {fileID: -6673019558837029127}
   - component: {fileID: 1777365702695090266}
@@ -55,6 +56,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeBase
   nodeManager: {fileID: 0}
+  nodeConnector: {fileID: 6307735114623837665}
   data: {fileID: 4265232483664593756}
 --- !u!114 &4265232483664593756
 MonoBehaviour:
@@ -69,11 +71,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeData
   nodeVisuals: {fileID: 6090523795456536996}
+  nodeID: 0
   nodeName: Node Name
-  position: {x: 0, y: 0}
-  variableName: 
+  variable: 
   arthimeticChange: 0
   variableChangeValue: 0
+  nodeCost: 0
+  childerenList: []
 --- !u!114 &6090523795456536996
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87,6 +91,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NodeVisuals
   nodeName: {fileID: 5862424019429367594}
+--- !u!114 &6307735114623837665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 668163324438882308}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3b0908eed26caa428f06e0705e8e55a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NodeConnector
+  linePrefab: {fileID: 8412532238960787854, guid: df8cebd1824632c44acf40f02c5b4d90, type: 3}
+  lineRenderer: {fileID: 0}
+  node: {fileID: -8476486391504782565}
+  hoveringOver: 0
 --- !u!212 &1383093427871574479
 SpriteRenderer:
   serializedVersion: 2
@@ -299,7 +319,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0

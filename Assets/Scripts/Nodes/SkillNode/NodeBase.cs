@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -5,10 +6,17 @@ using UnityEngine.InputSystem;
 public class NodeBase : MonoBehaviour, IPointerClickHandler, IDragHandler
 {
     public NodeManager nodeManager; // make this private later when the start node base is gone
+    [SerializeField] private NodeConnector nodeConnector;
     public NodeData data;
-    public void SetupNode(NodeManager nodeManager)
+    public void SetupNode(NodeManager nodeManager, int nodeID)
     {
         this.nodeManager = nodeManager;
+        data.SetUpData(nodeID);
+    }
+
+    public NodeConnector GetNodeConnector()
+    {
+        return nodeConnector;
     }
 
     public void OnDrag(PointerEventData eventData)
